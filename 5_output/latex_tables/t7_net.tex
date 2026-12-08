@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\centering
+\caption{Net effect of leverage on sustainability performance}\label{tab:net}
+\tablefont\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc}
+\toprule
+Effect & Estimate & 95\% CI & CI excl. zero & Share of net & One within-SD rise in LEV \\
+\midrule
+\multicolumn{6}{l}{\textit{Panel A: all firms}} \\
+Net (total) effect & $-3.674$ & $[-5.427,\ -0.354]$ & Yes & 100\% & $-0.69$ ($-11.1$\%) \\
+Direct effect & $-2.972$ & $[-4.565,\ 0.327]$ & No & 81\% & $-0.56$ ($-9.0$\%) \\
+Indirect effect via GI & $-0.702$ & $[-1.707,\ 0.142]$ & No & 19\% & $-0.13$ ($-2.1$\%) \\
+\midrule
+\multicolumn{6}{l}{\textit{Panel B: low-carbon industries (CRE\_IND = 0)}} \\
+Net (total) effect & $-4.012$ & $[-5.891,\ 0.646]$ & No & 100\% & $-0.76$ ($-12.1$\%) \\
+Direct effect & $-2.870$ & $[-4.796,\ 1.795]$ & No & 72\% & $-0.54$ ($-8.7$\%) \\
+Indirect effect via GI & $-1.142$ & $[-2.364,\ -0.015]$ & Yes & 28\% & $-0.22$ ($-3.5$\%) \\
+\midrule
+\multicolumn{6}{l}{\textit{Panel C: carbon-intensive industries (CRE\_IND = 1)}} \\
+Net (total) effect & $-3.201$ & $[-6.735,\ 0.973]$ & No & 100\% & $-0.60$ ($-9.7$\%) \\
+Direct effect & $-3.110$ & $[-6.677,\ 1.345]$ & No & 97\% & $-0.59$ ($-9.4$\%) \\
+Indirect effect via GI & $-0.091$ & $[-1.390,\ 0.954]$ & No & 3\% & $-0.02$ ($-0.3$\%) \\
+\bottomrule
+\end{tabular*}
+\end{adjustbox}
+\tabnote{The net (total) effect is the leverage coefficient in Equation (1) and equals the direct effect plus the indirect effect ($c' + a \times b$). Panels B and C evaluate Equations (1) to (5) with an LEV $\times$ CRE\_IND term in every equation, so that the total, direct and indirect effects are all conditional on industry. Confidence intervals are percentile intervals from firm-cluster bootstrap resamples: the 2,000 resamples of Table~\ref{tab:med} in Panel A and 1,000 resamples in Panels B and C. The last column multiplies each effect by the within-firm standard deviation of LEV (0.189) and expresses it in CSP points and, in parentheses, as a percentage of mean CSP (6.24).}
+\end{table}

@@ -1,0 +1,36 @@
+\begin{table}[!htbp]
+\centering
+\caption{Within-firm and between-firm effects of leverage}\label{tab:mundlak}
+\tablefont\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccc}
+\toprule
+ & (1) & (2) & (3) \\
+Dependent variable & CSP$_t$ & GI$_t$ & CSP$_t$ \\
+\midrule
+GI$_t$ &  &  & $14.987^{***}$ \\
+ &  &  & (1.763) \\
+LEV$_{t-1}$ (within-firm) & $-3.480^{***}$ & $-0.053^{*}$ & $-2.687^{***}$ \\
+ & (1.039) & (0.027) & (0.905) \\
+$\overline{\text{LEV}}_i$ (contextual) & $6.480^{***}$ & $0.113^{**}$ & $4.790^{***}$ \\
+ & (1.419) & (0.050) & (1.330) \\
+SIZE$_{t-1}$ & $0.327$ & $0.031$ & $-0.134$ \\
+ & (0.678) & (0.027) & (0.555) \\
+ROA$_{t-1}$ & $0.722$ & $-0.085$ & $1.989$ \\
+ & (2.166) & (0.069) & (1.900) \\
+TANG$_{t-1}$ & $-0.275$ & $-0.046$ & $0.416$ \\
+ & (1.637) & (0.046) & (1.517) \\
+LIQ$_{t-1}$ & $-0.040$ & $-0.002$ & $-0.013$ \\
+ & (0.082) & (0.003) & (0.091) \\
+Between-firm effect (within + contextual) & $3.000^{***}$ & $0.060$ & $2.103^{**}$ \\
+ & (1.090) & (0.039) & (1.002) \\
+\midrule
+Firm means of controls & Yes & Yes & Yes \\
+Sub-sector and year effects & Yes & Yes & Yes \\
+Observations & 513 & 513 & 513 \\
+$R^2$ & 0.609 & 0.457 & 0.718 \\
+\bottomrule
+\end{tabular*}
+\end{adjustbox}
+\tabnote{Correlated random effects (Mundlak) regressions that add the firm means of LEV and of each control to a pooled model with sub-sector and year effects. The within-firm coefficient equals the fixed-effects estimate; the between-firm effect is the sum of the within and contextual coefficients. Standard errors clustered by firm are in parentheses. *, ** and *** denote significance at the 10\%, 5\% and 1\% levels.}
+\end{table}

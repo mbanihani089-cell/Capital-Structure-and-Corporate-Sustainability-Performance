@@ -1,0 +1,87 @@
+# Replication package
+
+**Capital Structure and Corporate Sustainability Performance: The Mediating Role of Green Innovation and the Moderating Effect of Climate Risk Exposure. Evidence from the Muscat Stock Exchange, Oman**
+
+This package contains the raw hand-collected data, the cleaned analysis datasets, variable definitions and coding dictionaries, and all code used to build the variables and produce every table and figure in the manuscript. Running the scripts in the order below on the raw files reproduces the analysis datasets exactly and Tables 1 to 11 identically.
+
+## 1. Data sources
+
+All data are public. They come from the website of the Muscat Stock Exchange (MSX), https://www.msx.om:
+
+| Data | MSX source |
+|---|---|
+| Audited annual financial statements, fiscal years 2009 to 2025 | Company snapshot pages, "Financial Reports" (https://www.msx.om/snapshot.aspx?s=SYMBOL) |
+| Annual reports (board of directors report, MD&A, corporate governance report) | Same pages; English versions |
+| Year-end closing prices, volume and nominal value | MSX summary reports by security |
+| Cash dividends | Company snapshot pages, "Dividends" |
+| Company list, sector and sub-sector | MSX company directory (listed and delisted companies) |
+
+No proprietary database is used. The original filings remain available on the MSX website and can be located with the ticker (`symbol`) and fiscal year in every data file.
+
+## 2. Folder structure
+
+```
+1_raw_data/                     hand-collected firm-year data, as extracted from the MSX filings
+  firm_list.csv                 143 MSX companies: ticker, name, sector, sub-sector, listing status
+  financial_statements_firm_year.csv   balance sheet, income statement and cash-flow items (OMR), after OCR fills
+  annual_report_text_codes.csv  item-level codes from the annual reports: 30 MSX ESG metric scores
+                                (csp_flags, E1 to G9, each 0/1/2), 8 green innovation flags (gi_flags,
+                                GPD1 to GPC4), climate keyword counts, word counts, debt items, auditor
+  ocr_extracted_values.csv      values read by OCR from scanned statements (before validation)
+  ocr_fill_log.csv              which firm-year fields were filled from OCR, and from which filing
+  prices_annual_reports.csv     share prices reported in annual filings
+  yearend_prices.csv            year-end close, volume, turnover and nominal value from MSX reports
+  dividends.csv                 cash dividends (% of nominal value) by firm-year
+  pre_ocr/                      the two firm-year files as they were before the OCR step
+2_analysis_data/
+  MSX_Final_Analysis_Data_N513.csv / .dta    estimation sample (513 firm-years, 81 firms, 2011 to 2025)
+  MSX_Final_Analysis_Data_full_panel.csv     all 1,297 non-financial firm-years; IN_MAIN_SAMPLE flags the 513
+  MSX_Final_Analysis_Data.xlsx               both datasets plus definitions and the sample funnel
+3_documentation/
+  variable_definitions.csv      definition and role of every variable in the analysis datasets
+  text_coding_dictionaries.csv  keyword lists used to code the ESG metrics, green innovation items,
+                                climate-risk terms, and the carbon-intensive sub-sector classification
+  sample_construction.csv       sample funnel (Table 1)
+4_code/
+  0_setup.py                    copies the raw files into work/
+  a_collection_ocr/             OCR and parsing of scanned statements (documentation of the collection step)
+  b_variable_construction/      builds all variables and exports the analysis datasets
+  c_analysis/                   estimation, bootstrap, GMM, XAI, tables and figures
+  d_stata/                      optional Stata do-file for the main fixed-effects models
+5_output/                       tables (LaTeX), figures and the estimation log as reported in the manuscript
+```
+
+## 3. How to reproduce the results
+
+Requirements: Python 3.13 with the packages in `requirements.txt` (`pip install -r requirements.txt`). Run from the package's top folder:
+
+```
+python 4_code/0_setup.py
+python 4_code/b_variable_construction/build_vars.py     # variables from statements and text codes
+python 4_code/b_variable_construction/spec_prep.py      # lags, market leverage, standardised climate text
+python 4_code/b_variable_construction/build5.py         # dividend, cash, turnover and other extended ratios
+python 4_code/b_variable_construction/market_vars.py    # TL/TA, market capitalisation, MTB and their lags
+python 4_code/b_variable_construction/export_dataset.py # writes 2_analysis_data/*.csv
+cd 4_code/c_analysis
+python final_tlta.py     # inputs for Tables 1, 2, 4 to 6 and 8 to 10: FE mediation, bootstrap (2,000), Mundlak, robustness, system GMM (about 2 minutes)
+python final2.py         # Table 3 percentiles, Table 7 net effect by industry (1,000 bootstrap draws), Table 11 and Figures 2 and 3 (XGBoost and SHAP; about 1 minute)
+python gen_tables.py     # writes all LaTeX tables to 5_output/latex_tables/
+```
+
+Intermediate files are written to `work/`. Random seeds are fixed in the code, so the bootstrap intervals and machine-learning results reproduce exactly.
+
+`4_code/d_stata/replicate_main_tables.do` re-estimates the fixed-effects models of Table 5 in Stata with `reghdfe` on the `.dta` file. Coefficients should equal the Python results; clustered standard errors can differ slightly because of Stata's small-sample adjustment.
+
+Optional scripts in `c_analysis` (`curve.py`, `select.py`, `dyn.py`) run the specification curve, BIC model selection and further dynamic specifications discussed in the robustness section; `engine.py` (two-way fixed-effects estimator with firm-clustered errors) and `sysgmm.py` (two-step system GMM with collapsed instruments and Windmeijer correction) are helper modules.
+
+## 4. Data collection and cleaning
+
+1. **Firms.** All 143 companies on the MSX company list, listed and delisted. The 37 companies in the MSX financial sector are excluded, leaving 106 non-financial firms.
+2. **Financial statements.** For 2019 onwards, line items are taken from the MSX standard e-filing. For earlier years they are taken from the text layer of the filed PDF or Word statements. Scanned statements without a text layer are read by OCR (`a_collection_ocr/`): pages are rendered, read with Tesseract, values are assigned to columns by their x-position, and a firm-year is accepted only if total assets equal total liabilities plus equity within 0.5%. Unit errors (thousands versus units) are detected against the firm's median scale. `data_quality` records the source of each firm-year.
+3. **Annual-report text.** Each English annual report is coded against the dictionaries in `3_documentation/text_coding_dictionaries.csv`. Each of the 30 MSX ESG metrics scores 0 (absent), 1 (mentioned) or 2 (mentioned with a figure); each green innovation item scores 0 or 1. The item-level codes for every firm-year are in `1_raw_data/annual_report_text_codes.csv`, so all scores can be recomputed and checked.
+4. **Variables.** Ratios are winsorised at the 1st and 99th percentiles as stated in the code. Explanatory variables are lagged one year, using consecutive years only.
+5. **Sample.** Firm-years from 2011 with sustainability, green innovation and climate measures and lagged leverage and controls; singleton firms are dropped (Table 1).
+
+## 5. Notes
+
+The OCR scripts in `a_collection_ocr/` document how values were read from scanned statements during collection. They read page images exported from the MSX website at that time, which are not redistributed here; their output is supplied in `1_raw_data/ocr_extracted_values.csv` and `ocr_fill_log.csv`, and the analysis does not need them to be re-run.

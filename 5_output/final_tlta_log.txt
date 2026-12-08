@@ -1,0 +1,22 @@
+funnel [('Companies in the MSX company list (listed and delisted)', 143, None), ('Less: financial sector (banks, insurance, finance, investment)', np.int64(-37), None), ('Non-financial firms (Industrial and Services)', np.int64(106), None), ('Firm-years 2010-2025 for these firms', None, 1208), ('Firm-years with audited financial statements (total assets)', None, 984), ('Firm-years with machine-readable text (CSP and GI scored)', None, 848), ('Firm-years 2011-2025 with lagged leverage and controls', None, 522), ('Less: firms with a single observation', None, -9), ('Final estimation sample', 81, 513)]
+dq {'M': 263, 'A': 115, 'B': 68, 'O': 42, 'C': 25}
+{2011: 34, 2012: 38, 2013: 33, 2014: 29, 2015: 36, 2016: 23, 2017: 20, 2018: 20, 2019: 10, 2020: 10, 2021: 22, 2022: 58, 2023: 62, 2024: 60, 2025: 58}
+{'Industrial': 41, 'Services': 40}
+['Total effect', np.float64(-3.674), np.float64(-5.427), np.float64(-0.354)]
+['Direct effect', np.float64(-2.972), np.float64(-4.565), np.float64(0.327)]
+['a-path (leverage to GI)', np.float64(-0.056), np.float64(-0.121), np.float64(0.012)]
+['b-path (GI to CSP)', np.float64(12.485), np.float64(7.868), np.float64(15.874)]
+['Indirect effect', np.float64(-0.702), np.float64(-1.707), np.float64(0.142)]
+['Indirect effect, low-carbon industries', np.float64(-1.139), np.float64(-2.276), np.float64(-0.045)]
+['Indirect effect, carbon-intensive industries', np.float64(-0.09), np.float64(-1.48), np.float64(1.163)]
+['Index of moderated mediation, first stage', np.float64(1.049), np.float64(-0.625), np.float64(2.549)]
+['Index of moderated mediation, second stage', np.float64(0.349), np.float64(-0.088), np.float64(1.134)]
+Interest-bearing debt / TA {'total': (np.float64(-2.62), np.float64(1.453), 513), 'a': (np.float64(-0.038), np.float64(0.037), 513), 'b': (np.float64(-2.138), np.float64(1.234), 513)} GI 12.799 2.017
+Excluding negative-equity firm-years {'total': (np.float64(-2.595), np.float64(2.171), 490), 'a': (np.float64(-0.087), np.float64(0.069), 490), 'b': (np.float64(-1.487), np.float64(2.186), 490)} GI 12.75 2.037
+Size = ln(market capitalisation) {'total': (np.float64(-4.04), np.float64(1.177), 461), 'a': (np.float64(-0.058), np.float64(0.039), 461), 'b': (np.float64(-3.338), np.float64(1.129), 461)} GI 12.106 1.937
+Extended controls (dividends, growth, cash flow, turnover, margin) {'total': (np.float64(-4.438), np.float64(1.388), 430), 'a': (np.float64(-0.055), np.float64(0.039), 430), 'b': (np.float64(-3.801), np.float64(1.189), 430)} GI 11.543 2.42
+Same-year leverage and controls (t) {'total': (np.float64(-3.104), np.float64(0.871), 619), 'a': (np.float64(-0.043), np.float64(0.028), 619), 'b': (np.float64(-2.504), np.float64(0.799), 619)} GI 14.082 1.999
+Pre-2020 (before COVID-19 and Vision 2040) {'total': (np.float64(1.022), np.float64(1.6), 236), 'a': (np.float64(-0.072), np.float64(0.049), 236), 'b': (np.float64(1.976), np.float64(1.677), 236)} GI 13.219 5.641
+GMM total {'L_CSP': (np.float64(0.683), np.float64(0.05)), 'L_TLTA': (np.float64(0.188), np.float64(1.062)), 'L2_CSP': (np.float64(0.094), np.float64(0.075))} 0.745 0.598 441 83 45
+GMM a {'L_GI': (np.float64(0.697), np.float64(0.079)), 'L_TLTA': (np.float64(0.023), np.float64(0.031)), 'L2_GI': (np.float64(0.18), np.float64(0.08))} 0.143 0.467 441 83 45
+GMM b {'L_CSP': (np.float64(0.581), np.float64(0.071)), 'GI_INDEX': (np.float64(8.326), np.float64(4.993)), 'L_TLTA': (np.float64(-0.021), np.float64(0.816)), 'L2_CSP': (np.float64(0.086), np.float64(0.092))} 0.308 0.421 441 83 48

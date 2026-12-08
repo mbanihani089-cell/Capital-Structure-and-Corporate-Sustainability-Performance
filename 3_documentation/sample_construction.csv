@@ -1,0 +1,10 @@
+Step,Firms,Firm-years
+Companies on MSX list (listed and delisted),143.0,
+Less financial firms,-37.0,
+Non-financial firms,106.0,
+Firm-years 2009-2025,1208.0,
+With audited statements,,984.0
+With readable annual report text,,848.0
+With lagged leverage and controls,,522.0
+Less singleton firms,,-9.0
+Estimation sample,81.0,513.0

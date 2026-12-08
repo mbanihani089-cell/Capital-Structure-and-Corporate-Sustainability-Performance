@@ -1,0 +1,45 @@
+Measure,Item,"Keywords (case-insensitive, word-start match; * = any ending)"
+Green innovation items (GI_INDEX),GPD1 eco-friendly / recycled materials,environmentally friendly material; eco-friendly material; recycled material; recyclable material; biodegradable; sustainable material; green material; low-carbon material
+Green innovation items (GI_INDEX),GPD2 green / eco-designed products,eco-design; green product; environmentally friendly product; eco-friendly product; green building; energy efficient product; low carbon product; sustainable product
+Green innovation items (GI_INDEX),"GPD3 recyclability, reuse, circularity",recycl*; reuse; re-use; circular economy; waste-to-energy; upcycl*
+Green innovation items (GI_INDEX),GPD4 renewable / clean energy products,renewable energy; solar; wind energy; wind power; green hydrogen; clean energy; clean technology; electric vehicle; EV charging
+Green innovation items (GI_INDEX),GPC1 emission reduction in processes,emission(s) reduction; reduce/reducing emission; reduction in emission; reduce carbon; carbon footprint; decarboni*; flaring
+Green innovation items (GI_INDEX),GPC2 energy and water efficiency,energy efficiency; energy saving; reduce energy; water conservation; water saving; water recycling; reduce water; LED lighting
+Green innovation items (GI_INDEX),GPC3 waste and pollution treatment,waste management; waste reduction; waste treatment; wastewater treatment; effluent treatment; pollution control; pollution prevention; hazardous waste
+Green innovation items (GI_INDEX),GPC4 cleaner production / EMS / green technology,cleaner production; ISO 14001; environmental management system; green technolog*; environmental technolog*; green innovation; eco-innovation; environmental innovation
+Climate risk keywords (CRE_TEXT),Transition / regulatory,carbon tax; carbon price/pricing; net zero; net-zero; decarboni*; energy transition; Paris Agreement; COP28; carbon neutral; low carbon; emission(s) target; climate polic*; emissions trading; carbon market
+Climate risk keywords (CRE_TEXT),Physical,cyclone; flood; extreme heat; heat stress; rising temperature; sea level; drought; water scarcity; sandstorm; dust storm; extreme weather; natural disaster; Shaheen; Gonu; heavy rain
+Climate risk keywords (CRE_TEXT),General climate,climate change; climate risk; global warming; climate-related
+MSX 30 ESG metrics (CSP_TEXT),E1 GHG emissions,scope 1/2/3; GHG emission; greenhouse gas; CO2 emission; carbon emission; tCO2
+MSX 30 ESG metrics (CSP_TEXT),E2 Emissions intensity,emission(s) intensity; carbon intensity; GHG intensity
+MSX 30 ESG metrics (CSP_TEXT),E3 Energy usage,energy consumption; energy usage; energy consumed; MWh; gigajoule
+MSX 30 ESG metrics (CSP_TEXT),E4 Energy intensity,energy intensity
+MSX 30 ESG metrics (CSP_TEXT),E5 Energy mix,energy mix; renewable energy; solar
+MSX 30 ESG metrics (CSP_TEXT),E6 Water usage,water consumption; water usage; water consumed; water withdrawal
+MSX 30 ESG metrics (CSP_TEXT),E7 Environmental operations,environmental policy; recycling; waste management; energy management system; ISO 50001; ISO 14001
+MSX 30 ESG metrics (CSP_TEXT),E8 Management oversight,sustainability team/department/function; ESG team/function; HSE/HSSE department
+MSX 30 ESG metrics (CSP_TEXT),E9 Board oversight,sustainability committee; ESG committee; board oversight of sustainability/ESG
+MSX 30 ESG metrics (CSP_TEXT),E10 Climate risk mitigation,climate-related investment; climate resilience; climate change adaptation; climate-related infrastructure; climate change
+MSX 30 ESG metrics (CSP_TEXT),S1 CEO pay ratio,CEO pay ratio; CEO compensation/remuneration; chief executive officer remuneration
+MSX 30 ESG metrics (CSP_TEXT),S2 Gender pay ratio,gender pay; pay gap; equal pay; pay equity
+MSX 30 ESG metrics (CSP_TEXT),S3 Employee turnover,employee turnover; staff turnover; attrition
+MSX 30 ESG metrics (CSP_TEXT),S4 Gender diversity,female/women employees; gender diversity; female staff/workforce
+MSX 30 ESG metrics (CSP_TEXT),S5 Temporary worker ratio,temporary worker; contract worker/staff; part-time; outsourced staff
+MSX 30 ESG metrics (CSP_TEXT),S6 Non-discrimination,non-discrimination; discrimination; equal opportunit*
+MSX 30 ESG metrics (CSP_TEXT),S7 Injury rate,lost time injur*; LTIF; LTIR; injury rate; recordable injur*; TRIR; fatalit*
+MSX 30 ESG metrics (CSP_TEXT),S8 Health & safety,health and safety; occupational health; HSE policy; HSSE
+MSX 30 ESG metrics (CSP_TEXT),S9 Child & forced labour,child labour/labor; forced labour/labor
+MSX 30 ESG metrics (CSP_TEXT),S10 Human rights,human rights
+MSX 30 ESG metrics (CSP_TEXT),S11 Community investment,community investment; corporate social responsibility; CSR; donation; social investment; community development
+MSX 30 ESG metrics (CSP_TEXT),G1 Board diversity,female director; women on the board; female board; board diversity; woman director
+MSX 30 ESG metrics (CSP_TEXT),G2 Board independence,independent director; independent non-executive; independent member
+MSX 30 ESG metrics (CSP_TEXT),G3 Incentivised pay,sustainability-linked; ESG-linked; linked to sustainability; ESG KPI; sustainability KPI
+MSX 30 ESG metrics (CSP_TEXT),G4 Supplier code of conduct,supplier/vendor code of conduct; code of conduct for suppliers
+MSX 30 ESG metrics (CSP_TEXT),G5 Ethics & anti-corruption,anti-corruption; anti-bribery; code of ethics; whistleblow*
+MSX 30 ESG metrics (CSP_TEXT),G6 Data privacy,data privacy; data protection; personal data; GDPR
+MSX 30 ESG metrics (CSP_TEXT),G7 Sustainability reporting,sustainability report; ESG report
+MSX 30 ESG metrics (CSP_TEXT),G8 Disclosure practices,GRI; Global Reporting Initiative; sustainable development goal(s); SDGs; TCFD; SASB; Global Compact
+MSX 30 ESG metrics (CSP_TEXT),G9 External assurance,external/independent assurance; assurance provider; limited/reasonable assurance
+MSX 30 ESG metrics (CSP_TEXT),Scoring note,"Quantitative metrics (can score 2): E1, E2, E3, E4, E5, E6, E10, S1, S2, S3, S4, S5, S7, S11, G1, G2, G4. A sentence counts as quantitative when it contains a number other than a year or a standard code."
+Carbon-intensive industries (CRE_IND),Included MSX sub-sectors,Oil and Gas; Energy; Cement; Petrochemicals; Mining; Chemicals; Construction Materials
+Carbon-intensive industries (CRE_IND_NARROW),Included MSX sub-sectors,Oil and Gas; Energy; Cement; Petrochemicals

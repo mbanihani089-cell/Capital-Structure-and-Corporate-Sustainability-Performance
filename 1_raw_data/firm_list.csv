@@ -1,0 +1,144 @@
+symbol,name,sector,sub_sector,status
+AACT,AL ANWAR  CERAMIC,Industrial,Construction Materials,Listed
+AAIC,ALANWAR INVESTMENT,Financial,Investment,Listed
+ABOB,AHLI BANK,Financial,Banking,Listed
+ABRJ,ABRAJ ENERGY SERVICES,Services,Drilling and Other Services,Listed
+AFAI,ALFAJAR ALAMIA,Industrial,Mining,Listed
+AFIC,ARABIA FALCON INSURANCE,Financial,Insurance,Listed
+AINS,AHLIA INSURANCE,Financial,Insurance,Delisted
+AJSS,ALJAZEERA SERVICES,Services,Diversified Commercial Services,Listed
+AMAT,MADINA TAKAFUL,Financial,Insurance,Listed
+AMCI,ALMAHA CERAMICS,Industrial,Construction Materials,Listed
+AMII,AL MADINA INVESTMENT HOLDING,Financial,Investment,Listed
+AOFS,AL OMANIYA FINANCIAL SERVICES,Financial,Finance,Listed
+ASCO,ASYAD SHIPPING,Services,Logistics,Listed
+ATMI,JAZEERA STEEL PRODUCTS,Industrial,Construction Materials,Listed
+BACS,MAJAN COLLEGE,Services,Education,Listed
+BAHS,ALBATINAH HOTELS,Services,Tourism,Delisted
+BATP,ALBATINAH POWER,Services,Energy,Listed
+BKDB,BANK DHOFAR,Financial,Banking,Listed
+BKIZ,ALIZZ ISLAMIC BANK,Financial,Banking,Delisted
+BKMB,BANK MUSCAT,Financial,Banking,Listed
+BKNZ,BANK NIZWA,Financial,Banking,Listed
+BKSB,SOHAR INTERNATIONAL BANK,Financial,Banking,Listed
+BRDE,BARKA DESALINATION,Services,Energy,Listed
+BWPC,BARKA WATER AND POWER,Services,Energy,Listed
+CMII,CONSTRUCTION MATERIAL INDUSTRIES,Industrial,Construction Materials,Listed
+CSII,COMPUTER STATIONERY INDUSTRY,Industrial,Paper and Glass,Delisted
+DBCI,DHOFAR BEVERAGES,Industrial,Food,Listed
+DBIH,AL BATINAH DEVELOPMENT & INVESTMENT HO.,Financial,Investment,Listed
+DFIN,DHOFAR FOODS AND INVESTMENT,Industrial,Food,Listed
+DGEN,DHOFAR GENERATING,Services,Energy,Listed
+DICS,DHOFAR INSURANCE,Financial,Insurance,Listed
+DIDI,DHOFAR  INTERNATIONAL DEVELOPMENT & INVESTMENT,Financial,Investment,Listed
+DMGI,AL-OULA COMPANY,Industrial,Mining,Delisted
+DPCI,DHOFAR POULTRY,Industrial,Food,Delisted
+DTCS,DHOFAR TOURISM,Services,Tourism,Listed
+FINC,FINANCIAL CORPORATION,Financial,Investment,Listed
+FSCI,FINANCIAL SERVICES,Financial,Investment,Listed
+GECS,GALFAR ENGINEERING & CONTRACTING,Industrial,Engineering,Listed
+GFIC,GLOBAL FINANCIAL INVESTMENT HO.,Financial,Investment,Listed
+GHOS,GULF HOTELS (OM),Services,Tourism,Listed
+GICI,GULF INTERNATIONAL CHEMICALS,Industrial,Chemicals,Listed
+GISI,GULF INVEST. HOLD,Financial,Investment,Delisted
+GMPI,GULF MUSHROOM PRODUCTS,Industrial,Food,Listed
+GSCI,GULF STONES,Industrial,Mining,Other
+HBMO,HSBC BANK OMAN,Financial,Banking,Delisted
+HECI,AL HASSAN ENGINEERING (Under Liquidation),Industrial,Engineering,Listed
+HMCI,HOTELS MANAGEMENT COMPANY INTERNATIONAL,Services,Tourism,Listed
+KPCS,AL KAMEL POWER ( Under Liquidation ),Services,Energy,Other
+LIVA,LIVA GROUP,Financial,Insurance,Listed
+MCDE,MUSCAT CITY DESALINATION,Services,Energy,Listed
+MCTI,MUSCAT INSURANCE,Financial,Insurance,Listed
+MFCI,MUSCAT FINANCE,Financial,Finance,Listed
+MGCI,MAJAN GLASS,Industrial,Paper and Glass,Delisted
+MGMC,MUSCAT GASES,Services,Oil and Gas,Listed
+MHAS,Al MAHA PETROLEUM PRODUCTS MARKETING,Services,Oil and Gas,Listed
+MSPW,MUSANDAM POWER,Services,Energy,Listed
+MTMI,MUSCAT THREAD MILLS,Industrial,Textiles,Listed
+NAPI,NATIONAL ALUMINIUM PRODUCTS,Industrial,Construction Materials,Listed
+NBII,NATIONAL BISCUIT INDUSTRIES LIMITED,Industrial,Food,Listed
+NBOB,NATIONAL BANK OMAN,Financial,Banking,Listed
+NDTI,NATIONAL DETERGENT,Industrial,Chemicals,Listed
+NFCI,NATIONAL FINANCE,Financial,Finance,Listed
+NGCI,NATIONAL GAS,Services,Oil and Gas,Listed
+NMWI,NATIONAL MINERAL WATER,Industrial,Food,Listed
+NRED,NATIONAL REAL ESTATE DEVELOPMENT & INVESTMENTS,Financial,Real Estate,Other
+OAB,OMAN ARAB BANK,Financial,Banking,Listed
+OCAI,OMAN CABLES INDUSTRY,Industrial,Electrical,Listed
+OCCI,OMAN CHROMITE,Industrial,Mining,Listed
+OCHL,OMAN CHLORINE,Industrial,Chemicals,Listed
+OCOI,OMAN CEMENT,Industrial,Cement,Listed
+OEFI,OMANI EURO FOOD INDUSTRIES,Industrial,Food,Listed
+OEIO,OMAN  EMIRATES HO.,Financial,Investment,Listed
+OETI,OMAN EDUCATION & TRAINING INVESTMENTS,Services,Education,Listed
+OFCI,OMAN FISHERIES,Industrial,Food,Listed
+OFMI,OMAN FLOUR MILLS,Industrial,Food,Listed
+OIFC,OMAN INVESTMENT & FINANCE,Services,Diversified Commercial Services,Delisted
+OMCI,OMAN CERAMIC (Under Liquidation ),Industrial,Construction Materials,Listed
+OMVS,OMINVEST,Financial,Investment,Listed
+ONES,OMAN NATIONAL ENGINEERING & INVESTMENT,Services,Diversified Commercial Services,Listed
+OOMS,OMAN OIL MARKETING,Services,Oil and Gas,Listed
+OPCI,OMAN  PACKAGING,Industrial,Paper and Glass,Listed
+OQBI,OQ BASE INDUSTRIES (SFZ),Industrial,Petrochemicals,Listed
+OQEP,OQ EXPLORATION AND PRODUCTION,Services,Oil and Gas,Listed
+OQGN,OQ GAS NETWORKS,Services,Oil and Gas,Listed
+OQIC,OMAN QATAR INSURANCE,Financial,Insurance,Listed
+ORCI,OMAN REFRESHMENT,Industrial,Food,Listed
+ORDS,OOREDOO,Services,Telecommunication,Listed
+ORIC,OMAN REINSURANCE,Financial,Insurance,Listed
+OSCI,OMAN SWEETS ( Under Liquidation ),Industrial,Food,Listed
+OTEL,OMAN TELECOM,Services,Telecommunication,Listed
+OUIC,OMAN UNITED INSURANCE,Financial,Insurance,Listed
+PCLI,PACKAGING CO. LTD,Industrial,Paper and Glass,Delisted
+PHPC,PHOENIX POWER,Services,Energy,Listed
+RCCI,RAYSUT CEMENT,Industrial,Cement,Listed
+RNSS,RENAISSANCE SERVICES,Services,Diversified Commercial Services,Listed
+SAHS,SAHARA HOSPITALITY,Services,Tourism,Listed
+SFMI,SALALAH MILLS,Industrial,Food,Listed
+SHCS,SALALAH BEACH RESORT,Services,Tourism,Delisted
+SHPS,SOHAR POWER,Services,Energy,Listed
+SHRQ,SHARQIYAH DESALINATION,Services,Energy,Listed
+SIHC,AL SHARQIYA INVESTMENT HO.,Financial,Investment,Listed
+SMNP,SMN POWER HOLDING,Services,Energy,Listed
+SOMS,SHELL OMAN MARKETING,Services,Oil and Gas,Listed
+SPFI,ASAFFA FOODS,Industrial,Food,Listed
+SPSI,SALALAH PORT SERVICES,Services,Logistics,Listed
+SSPW,SEMBCORP SALALAH,Services,Energy,Listed
+SUWP,AL SUWADI POWER,Services,Energy,Listed
+TAOI,TAKAFUL OMAN,Financial,Insurance,Listed
+TFCI,TAAGEER FINANCE,Financial,Finance,Listed
+UBAR,UBAR HOTELS and RESORTS,Services,Tourism,Listed
+UECS,UNITED POWER,Services,Energy,Delisted
+UFCI,UNITED FINANCE,Financial,Finance,Listed
+VISN,VISION INSURANCE,Financial,Insurance,Delisted
+VOES,VOLTAMP ENERGY,Industrial,Electrical,Listed
+AACI,AL AHLIA CONVERTING IND,Industrial,Paper and Glass,Delisted
+AADI,AL AHLIA DETERGENT,Industrial,Chemicals,Delisted
+ABIS,AL BATINAH INTERNATIONAL,Services,Diversified Commercial Services,Delisted
+DHUS,DHOFAR UNIVERSITY,Services,Education,Delisted
+FIPC,FLEXIBLE IND. PACKAGES,Industrial,Paper and Glass,Delisted
+NHIS,NAT. HOSPITALITY INSTITUTE,Services,Tourism,Delisted
+NPFI,NATIONAL PACKAGING FACTORY,Industrial,Paper and Glass,Delisted
+NPMI,NAT. PHARMACEUTICAL IND.,Industrial,Chemicals,Delisted
+NRCI,OMAN FOODS INTERNATIONAL,Industrial,Food,Delisted
+OFII,OMAN FILTERS INDUSTRY,Industrial,Engineering,Delisted
+OFOI,OMAN FIBER OPTIC,Industrial,Electrical,Delisted
+OHII,OMAN HOLDING INTERNATIONAL,Services,Diversified Commercial Services,Delisted
+OHTS,OMAN HOTELS AND TOURISM,Services,Tourism,Delisted
+OTHI,OMAN TEXTILE HOLDING,Industrial,Textiles,Delisted
+PSCS,PORT SERVICES CORPORATION,Services,Logistics,Delisted
+AKPI,GULF PLASTIC INDUSTRIES,Industrial,Petrochemicals,Delisted
+AKPP,TAGHLEEF INDUSTRIES,Industrial,Petrochemicals,Delisted
+AVOI,AREEJ VEGET. OILS AND DERIV,Industrial,Food,Delisted
+CGPI,CEMENT AND GYPSUM PRODUCTS,Industrial,Construction Materials,Delisted
+DHPS,DHOFAR POWER,Services,Energy,Delisted
+OADI,OMAN AGRICULTURE DEV.,Industrial,Food,Delisted
+OCHI,OMAN CHEMICAL INDUSTRIES,Industrial,Chemicals,Delisted
+OMPS,OMAN MEDICAL PROJECTS,Services,Diversified Commercial Services,Delisted
+ONDP,OMAN NAT. DAIRY PRODUCTS,Industrial,Food,Delisted
+SPCI,SOHAR POULTRY,Industrial,Food,Delisted
+ABHS,AL BURAIMI HOTEL,Services,Tourism,Delisted
+ABMI,ABRASIVES MANUFACTURING,Industrial,Construction Materials,Delisted
+DFII,DHOFAR FISHERIES,Industrial,Food,Delisted
+OIMS,OMAN INT. MARKETING,Services,Diversified Commercial Services,Delisted

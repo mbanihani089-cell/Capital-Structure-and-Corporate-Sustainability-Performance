@@ -1,0 +1,12 @@
+{
+  "upload_type": "dataset",
+  "title": "Replication package: Capital structure and corporate sustainability performance, evidence from the Muscat Stock Exchange (Oman)",
+  "creators": [
+    {"name": "Bani Hani, Mohammad", "affiliation": "Independent Researcher, Amman, Jordan", "orcid": "0009-0000-6943-1253"}
+  ],
+  "description": "Hand-collected firm-year data for 106 non-financial companies listed on the Muscat Stock Exchange, fiscal years 2009 to 2025. The package includes the raw financial statement items, item-level codes from annual reports (30 MSX ESG metrics, 8 green innovation items and climate-risk terms), the analysis datasets (513 firm-years, 81 firms, 2011 to 2025) in CSV, Excel and Stata formats, variable definitions, coding dictionaries, and the Python and Stata code that reproduces all tables and figures of the accompanying manuscript. The source filings are public on https://www.msx.om.",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["capital structure", "sustainability performance", "green innovation", "climate risk", "Oman", "Muscat Stock Exchange"],
+  "version": "1.0"
+}

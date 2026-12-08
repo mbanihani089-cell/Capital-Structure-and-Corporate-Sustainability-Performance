@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering
+\caption{Robustness tests}\label{tab:robust}
+\tablefont\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{4.6cm}ccccc}
+\toprule
+Specification & LEV $\rightarrow$ CSP & LEV $\rightarrow$ GI & LEV $\rightarrow$ CSP (direct) & GI $\rightarrow$ CSP & N \\
+\midrule
+Baseline (Table~\ref{tab:main}) & $-3.674^{***}$ (1.184) & $-0.056^{*}$ (0.032) & $-2.972^{***}$ (1.056) & $12.485^{***}$ (2.034) & 513 \\
+Interest-bearing debt / TA & $-2.620^{*}$ (1.453) & $-0.038$ (0.037) & $-2.138^{*}$ (1.234) & $12.799^{***}$ (2.017) & 513 \\
+Excluding negative-equity firm-years & $-2.595$ (2.171) & $-0.087$ (0.069) & $-1.487$ (2.186) & $12.750^{***}$ (2.037) & 490 \\
+Size = ln(market capitalisation) & $-4.040^{***}$ (1.177) & $-0.058$ (0.039) & $-3.338^{***}$ (1.129) & $12.106^{***}$ (1.937) & 461 \\
+Extended controls (dividends, growth, cash flow, turnover, margin) & $-4.438^{***}$ (1.388) & $-0.055$ (0.039) & $-3.801^{***}$ (1.189) & $11.543^{***}$ (2.420) & 430 \\
+Same-year leverage and controls (t) & $-3.104^{***}$ (0.871) & $-0.043$ (0.028) & $-2.504^{***}$ (0.799) & $14.082^{***}$ (1.999) & 619 \\
+Pre-2020 (before COVID-19 and Vision 2040) & $1.022$ (1.600) & $-0.072$ (0.049) & $1.976$ (1.677) & $13.219^{**}$ (5.641) & 236 \\
+\bottomrule
+\end{tabular*}
+\end{adjustbox}
+\tabnote{Each row re-estimates Equations (1) to (3) with firm and year fixed effects and firm-clustered standard errors (in parentheses). Columns report the leverage coefficient in each equation and the GI coefficient in Equation (3). *, ** and *** denote significance at the 10\%, 5\% and 1\% levels.}
+\end{table}

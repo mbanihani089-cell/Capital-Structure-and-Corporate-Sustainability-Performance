@@ -1,0 +1,40 @@
+\begin{table}[!htbp]
+\centering
+\caption{Capital structure, green innovation and sustainability performance}\label{tab:main}
+\tablefont\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc}
+\toprule
+ & (1) & (2) & (3) & (4) & (5) \\
+Dependent variable & CSP$_t$ & GI$_t$ & CSP$_t$ & GI$_t$ & CSP$_t$ \\
+\midrule
+LEV$_{t-1}$ & $-3.674^{***}$ & $-0.056^{*}$ & $-2.972^{***}$ &  &  \\
+ & (1.184) & (0.032) & (1.056) &  &  \\
+LEV$_{t-1}$ (centred) &  &  &  & $-0.091^{***}$ & $-2.756^{***}$ \\
+ &  &  &  & (0.030) & (1.044) \\
+LEV$_{t-1}$ $\times$ CRE\_IND &  &  &  & $0.084^{**}$ &  \\
+ &  &  &  & (0.038) &  \\
+GI$_t$ &  &  & $12.485^{***}$ &  &  \\
+ &  &  & (2.034) &  &  \\
+GI$_t$ (centred) &  &  &  &  & $15.244^{***}$ \\
+ &  &  &  &  & (2.688) \\
+GI$_t$ $\times$ CRE\_IND &  &  &  &  & $-6.197^{*}$ \\
+ &  &  &  &  & (3.636) \\
+SIZE$_{t-1}$ & $0.163$ & $0.027$ & $-0.175$ & $0.028$ & $-0.090$ \\
+ & (0.731) & (0.028) & (0.615) & (0.026) & (0.563) \\
+ROA$_{t-1}$ & $1.676$ & $-0.053$ & $2.335$ & $-0.041$ & $2.537$ \\
+ & (2.287) & (0.073) & (1.982) & (0.072) & (1.964) \\
+TANG$_{t-1}$ & $0.313$ & $-0.019$ & $0.551$ & $-0.013$ & $0.536$ \\
+ & (1.794) & (0.050) & (1.667) & (0.050) & (1.678) \\
+LIQ$_{t-1}$ & $-0.030$ & $-0.002$ & $-0.007$ & $-0.002$ & $-0.003$ \\
+ & (0.087) & (0.003) & (0.089) & (0.003) & (0.090) \\
+\midrule
+Firm and year fixed effects & Yes & Yes & Yes & Yes & Yes \\
+Observations & 513 & 513 & 513 & 513 & 513 \\
+Firms & 81 & 81 & 81 & 81 & 81 \\
+Within $R^2$ & 0.094 & 0.026 & 0.272 & 0.036 & 0.285 \\
+\bottomrule
+\end{tabular*}
+\end{adjustbox}
+\tabnote{Columns (1) to (3) estimate Equations (1) to (3); columns (4) and (5) add the climate-exposure interactions of Equations (4) and (5). CRE\_IND is time-invariant and is absorbed by the firm fixed effects. LEV and GI are mean-centred in columns (4) and (5). Standard errors clustered by firm are in parentheses. *, ** and *** denote significance at the 10\%, 5\% and 1\% levels.}
+\end{table}

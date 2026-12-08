@@ -1,0 +1,266 @@
+symbol,year,source_filing_FY,fields_filled
+AFAI,2020,2020,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit debt
+AFAI,2017,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+AACT,2013,2013,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue cfo capex debt
+AFAI,2015,2015,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit capex debt
+AACT,2019,2019,total_liabilities
+AFAI,2012,2012,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+ABHS,2010,2010,total_assets total_liabilities total_equity current_liabilities noncurrent_liabilities cash_bs ppe share_capital cfo debt
+SSPW,2015,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit debt
+SSPW,2017,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+SSPW,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital net_profit debt
+SUWP,2017,2017,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe revenue net_profit cfo capex debt
+SUWP,2019,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue debt
+UBAR,2010,2010,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue cfo capex debt
+UBAR,2012,2012,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue debt
+UECS,2013,2013,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs ppe share_capital revenue debt
+UECS,2017,2017,total_assets total_liabilities total_equity cash_bs share_capital revenue net_profit debt
+UECS,2020,2020,total_assets current_liabilities cash_bs share_capital revenue net_profit cfo debt
+VOES,2015,2015,total_assets total_liabilities total_equity current_assets noncurrent_liabilities ppe share_capital revenue net_profit cfo capex
+VOES,2017,2017,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue debt
+VOES,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities ppe share_capital net_profit debt
+OIFC,2013,2013,total_assets total_liabilities total_equity current_assets cash_bs share_capital revenue net_profit cfo capex debt
+OIMS,2019,2019,total_assets total_liabilities total_equity current_liabilities cash_bs share_capital net_profit debt
+OIMS,2020,2020,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs share_capital net_profit debt
+OMCI,2019,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs ppe share_capital net_profit capex debt
+BWPC,2019,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities ppe share_capital debt
+CMII,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit debt
+CSII,2014,2014,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital debt
+DFII,2020,2020,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+DGEN,2019,2019,total_assets total_liabilities total_equity cash_bs share_capital capex debt
+DHPS,2010,2010,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital revenue net_profit cfo debt
+DMGI,2009,2009,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+DMGI,2011,2011,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+DPCI,2009,2009,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+DPCI,2019,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+DTCS,2020,2020,current_assets cash_bs net_profit
+GHOS,2019,2019,total_assets total_liabilities total_equity cash_bs share_capital cfo capex debt
+RNSS,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue capex debt
+SAHS,2013,2013,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital debt
+SAHS,2015,2015,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs debt
+SAHS,2017,2017,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs share_capital revenue net_profit cfo debt
+GMPI,2015,2015,total_assets total_liabilities total_equity current_liabilities ppe share_capital revenue net_profit cfo capex
+GMPI,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+GSCI,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital debt
+HECI,2015,2015,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs share_capital net_profit cfo capex debt
+HECI,2017,2017,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs share_capital net_profit cfo capex debt
+HECI,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit capex debt
+HMCI,2011,2011,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue capex debt
+KPCS,2012,2012,cash_bs capex
+KPCS,2017,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+KPCS,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+MCDE,2017,2017,total_assets total_liabilities total_equity current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+MCDE,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital capex debt
+BAHS,2019,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo debt
+BWPC,2011,2011,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+BWPC,2015,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit debt
+BWPC,2017,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit debt
+OMCI,2020,2020,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue cfo capex debt
+ONES,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue capex debt
+OOMS,2019,2019,total_assets total_liabilities total_equity current_assets cash_bs ppe share_capital net_profit debt
+OPCI,2019,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+ORCI,2019,2019,total_assets total_liabilities total_equity share_capital revenue net_profit debt
+OSCI,2009,2009,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+OSCI,2019,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit debt
+OTEL,2011,2011,total_assets cash_bs ppe share_capital net_profit cfo capex debt
+OTEL,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue capex debt
+PCLI,2019,2019,total_assets cash_bs ppe share_capital revenue net_profit cfo capex debt
+PHPC,2019,2019,total_assets total_liabilities total_equity ppe share_capital revenue net_profit cfo debt
+RCCI,2019,2019,total_assets total_liabilities total_equity current_assets cash_bs ppe share_capital net_profit cfo debt
+NPMI,2017,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+OCAI,2011,2011,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital cfo capex debt
+OCAI,2013,2013,total_assets total_liabilities total_equity current_assets cash_bs ppe share_capital revenue net_profit cfo capex debt
+OCAI,2017,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo debt
+MSPW,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+MTMI,2012,2012,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe revenue cfo capex debt
+MTMI,2017,2017,total_assets total_liabilities total_equity cash_bs ppe share_capital debt
+NBII,2013,2013,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo debt
+NBII,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+NBII,2020,2020,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+NDTI,2019,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital debt
+NHIS,2015,2015,total_assets total_liabilities total_equity current_assets cash_bs share_capital revenue cfo capex debt
+NMWI,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit debt
+NPMI,2015,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe cfo capex debt
+GICI,2015,2015,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+GICI,2019,2019,total_liabilities net_profit capex
+GMPI,2010,2010,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital net_profit capex debt
+GMPI,2013,2013,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+OCAI,2019,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs ppe share_capital revenue cfo capex debt
+OCCI,2013,2013,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+OCCI,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital net_profit capex debt
+OCHL,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit debt
+OCOI,2019,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities ppe share_capital revenue net_profit cfo capex
+OEFI,2009,2009,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+OEFI,2019,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs ppe share_capital revenue net_profit debt
+OETI,2020,2020,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital debt
+OFCI,2014,2014,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+OFCI,2019,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital net_profit cfo capex debt
+OFMI,2009,2009,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital cfo capex debt
+OHTS,2013,2013,total_assets total_liabilities total_equity cash_bs share_capital revenue net_profit cfo capex debt
+MGCI,2014,2014,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+MHAS,2016,2016,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+MHAS,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital revenue cfo capex debt
+AJSS,2019,2019,total_assets current_assets noncurrent_liabilities cash_bs share_capital revenue net_profit debt
+AKPI,2015,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo debt
+AMCI,2015,2015,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue cfo capex debt
+AMCI,2017,2017,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue cfo capex debt
+AMCI,2019,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+ATMI,2010,2010,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+ATMI,2013,2013,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit capex debt
+ATMI,2016,2016,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue cfo capex debt
+ATMI,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit debt
+AVOI,2011,2011,total_assets total_liabilities total_equity ppe share_capital revenue net_profit cfo capex debt
+BACS,2012,2012,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital net_profit cfo capex debt
+BACS,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital net_profit cfo capex debt
+BACS,2020,2020,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs share_capital cfo capex debt
+SMNP,2019,2019,total_assets total_liabilities total_equity cash_bs share_capital revenue capex debt
+SOMS,2013,2013,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital cfo capex debt
+SOMS,2015,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue capex debt
+SOMS,2017,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+SPSI,2015,2015,total_assets total_liabilities total_equity cash_bs share_capital debt
+SAHS,2019,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+SHCS,2012,2012,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital revenue net_profit cfo capex debt
+SHCS,2019,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities ppe share_capital revenue net_profit cfo capex debt
+SHPS,2011,2011,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital revenue net_profit cfo debt
+SHPS,2013,2013,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+SHPS,2017,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+SHRQ,2013,2013,total_assets total_liabilities total_equity current_assets noncurrent_liabilities share_capital cfo debt
+SHRQ,2015,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities share_capital revenue debt
+SHRQ,2017,2017,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs share_capital cfo debt
+SHRQ,2019,2019,total_assets total_liabilities total_equity ppe debt
+SMNP,2013,2013,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+SMNP,2015,2015,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+SMNP,2017,2017,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue cfo capex debt
+ABHS,2019,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+ABMI,2009,2009,total_assets cash_bs ppe share_capital revenue net_profit cfo capex debt
+ABMI,2014,2014,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital revenue net_profit cfo debt
+ABMI,2016,2016,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital revenue net_profit cfo debt
+ABHS,2011,2012,total_assets total_liabilities total_equity current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue debt
+ABHS,2018,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+ABMI,2008,2009,total_assets cash_bs ppe share_capital revenue net_profit cfo capex
+ABMI,2013,2014,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital revenue net_profit cfo
+SHRQ,2016,2017,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs share_capital cfo debt
+SMNP,2012,2013,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+SMNP,2014,2015,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+SMNP,2016,2017,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue cfo capex debt
+SHPS,2012,2013,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+SHPS,2016,2017,total_liabilities total_equity cash_bs capex
+SHRQ,2012,2013,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities share_capital cfo
+SHRQ,2014,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities share_capital revenue debt
+SAHS,2018,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+SHCS,2011,2012,total_liabilities cash_bs capex
+SHPS,2010,2011,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital revenue net_profit cfo debt
+SOMS,2012,2013,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital cfo capex debt
+SOMS,2014,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue capex debt
+SOMS,2016,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+ATMI,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit
+AVOI,2010,2011,total_assets total_liabilities total_equity ppe share_capital revenue net_profit cfo capex debt
+BACS,2011,2012,current_liabilities cash_bs capex
+BACS,2018,2019,cash_bs net_profit capex
+AMCI,2018,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+ATMI,2012,2013,cash_bs capex
+ATMI,2015,2016,cash_bs capex
+AJSS,2018,2019,total_assets current_assets noncurrent_liabilities cash_bs share_capital revenue net_profit debt
+AKPI,2014,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo debt
+AKPP,2009,2010,cash_bs capex
+AMCI,2016,2017,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue cfo capex debt
+MCDE,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital capex debt
+MGCI,2013,2014,current_assets current_liabilities noncurrent_liabilities cash_bs capex
+MGCI,2018,2019,total_assets total_liabilities total_equity cash_bs share_capital revenue net_profit cfo capex debt
+MHAS,2015,2016,cash_bs capex
+MHAS,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital revenue cfo capex debt
+OFCI,2013,2014,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+OFCI,2018,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital net_profit cfo capex
+OFMI,2008,2009,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital
+OHTS,2012,2013,cash_bs net_profit capex
+OCOI,2018,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities ppe share_capital revenue net_profit capex debt
+OEFI,2008,2009,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex
+OEFI,2018,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+OETI,2019,2020,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital debt
+OCAI,2018,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs ppe share_capital revenue cfo capex debt
+OCCI,2012,2013,cash_bs capex
+OCCI,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital net_profit capex debt
+OCHL,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit debt
+GHOS,2018,2019,total_assets total_liabilities total_equity cash_bs share_capital revenue cfo capex debt
+GICI,2018,2019,total_liabilities net_profit capex debt
+GMPI,2009,2010,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit capex debt
+GMPI,2012,2013,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+NGCI,2018,2019,debt
+NHIS,2014,2015,cash_bs capex
+NMWI,2016,2017,cash_bs capex
+NMWI,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit debt
+NPMI,2014,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe cfo capex debt
+NBII,2012,2013,noncurrent_liabilities cash_bs share_capital
+NBII,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+MSPW,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex
+MTMI,2011,2012,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe revenue cfo capex debt
+MTMI,2016,2017,cash_bs
+NAPI,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+NPMI,2016,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+OCAI,2010,2011,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital cfo capex debt
+OCAI,2014,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+OCAI,2016,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital cfo debt
+OTEL,2010,2011,total_assets total_liabilities total_equity cash_bs ppe share_capital net_profit cfo capex debt
+PCLI,2018,2019,total_assets cash_bs ppe share_capital revenue net_profit cfo capex debt
+PHPC,2018,2019,total_assets total_liabilities total_equity ppe share_capital revenue net_profit cfo debt
+RCCI,2018,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs ppe share_capital net_profit cfo debt
+OPCI,2018,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+ORCI,2018,2019,total_assets total_liabilities total_equity share_capital revenue net_profit debt
+OSCI,2008,2009,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex
+OSCI,2018,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit debt
+OMCI,2018,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs ppe share_capital net_profit capex debt
+ONES,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue capex
+OOMS,2018,2019,total_assets total_liabilities total_equity current_assets cash_bs ppe share_capital revenue net_profit cfo capex debt
+BAHS,2018,2019,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo debt
+BWPC,2010,2011,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit cfo capex debt
+BWPC,2014,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit debt
+KPCS,2011,2012,cash_bs capex
+KPCS,2016,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+KPCS,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+MCDE,2016,2017,total_assets total_liabilities total_equity current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex
+HECI,2016,2017,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs share_capital net_profit cfo capex debt
+HECI,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit capex debt
+HMCI,2010,2011,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue capex debt
+HMCI,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs net_profit cfo capex
+GMPI,2014,2015,total_assets total_liabilities total_equity current_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+GMPI,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+GSCI,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital debt
+HECI,2014,2015,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs share_capital net_profit cfo capex debt
+RNSS,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue capex debt
+SAHS,2012,2013,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital debt
+SAHS,2014,2015,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs share_capital debt
+SAHS,2016,2017,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs share_capital revenue net_profit cfo debt
+DMGI,2010,2011,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+DPCI,2008,2009,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex
+DPCI,2018,2019,cash_bs capex
+DTCS,2019,2020,current_assets cash_bs net_profit
+DGEN,2018,2019,total_assets total_liabilities total_equity cash_bs share_capital capex
+DHPS,2009,2010,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital revenue net_profit cfo debt
+DMGI,2008,2009,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital revenue net_profit cfo capex
+BWPC,2016,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit debt
+BWPC,2018,2019,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs ppe share_capital debt
+CMII,2018,2019,cash_bs capex
+CSII,2013,2014,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital debt
+CSII,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+OHTS,2016,2017,total_assets total_liabilities total_equity cash_bs share_capital revenue net_profit cfo capex debt
+OIFC,2012,2013,total_assets total_liabilities total_equity current_assets cash_bs share_capital revenue net_profit cfo capex debt
+OIMS,2010,2011,total_assets total_liabilities total_equity current_assets cash_bs share_capital revenue net_profit cfo debt
+UECS,2016,2017,total_assets total_liabilities total_equity noncurrent_liabilities cash_bs share_capital revenue net_profit debt
+UECS,2019,2020,total_liabilities net_profit
+VOES,2016,2017,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue debt
+ABMI,2015,2016,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital revenue net_profit cfo debt
+UBAR,2009,2010,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue cfo capex debt
+UBAR,2011,2012,total_assets total_liabilities total_equity cash_bs ppe share_capital debt
+UECS,2012,2013,total_assets total_liabilities total_equity current_assets noncurrent_liabilities cash_bs ppe share_capital revenue cfo debt
+SSPW,2014,2015,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit debt
+SSPW,2016,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+SSPW,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs share_capital net_profit debt
+SUWP,2016,2017,total_assets total_liabilities total_equity current_assets current_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+ABHS,2009,2010,total_assets total_liabilities total_equity current_liabilities noncurrent_liabilities cash_bs ppe share_capital cfo debt
+AFAI,2011,2012,cash_bs net_profit cfo capex
+AACT,2018,2019,total_liabilities debt
+AFAI,2014,2015,total_assets total_liabilities total_equity cash_bs ppe share_capital revenue net_profit capex debt
+AACT,2012,2013,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue cfo capex debt
+AFAI,2016,2017,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital revenue net_profit cfo capex debt
+VOES,2018,2019,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities ppe share_capital net_profit debt
+AFAI,2019,2020,total_assets total_liabilities total_equity current_assets current_liabilities noncurrent_liabilities cash_bs ppe share_capital net_profit

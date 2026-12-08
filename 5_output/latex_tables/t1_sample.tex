@@ -1,0 +1,36 @@
+\begin{table}[!htbp]
+\centering
+\caption{Sample selection and data sources}\label{tab:sample}
+\tablefont\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{11cm}rr}
+\toprule
+\multicolumn{3}{l}{\textit{Panel A: sample construction}} \\
+ & Firms & Firm-years \\
+\midrule
+Companies in the MSX company list (listed and delisted) & 143 &  \\
+Less: financial sector (banks, insurance, finance, investment) & -37 &  \\
+Non-financial firms (Industrial and Services) & 106 &  \\
+Firm-years 2010-2025 for these firms &  & 1208 \\
+Firm-years with audited financial statements (total assets) &  & 984 \\
+Firm-years with machine-readable text (CSP and GI scored) &  & 848 \\
+Firm-years 2011-2025 with lagged leverage and controls &  & 522 \\
+Less: firms with a single observation &  & -9 \\
+Final estimation sample & 81 & 513 \\
+\midrule
+\multicolumn{3}{l}{\textit{Panel B: source of the lagged financial statements}} \\
+MSX electronic filing (FY2019 onward) & & 263 \\
+Own filing, balanced and confirmed by next-year comparative & & 115 \\
+Own filing, balanced, no comparative available & & 68 \\
+Comparative column of the next-year filing & & 25 \\
+Optical character recognition of a scanned filing, identity verified & & 42 \\
+\midrule
+\multicolumn{3}{l}{\textit{Panel C: observations by year}} \\
+ \multicolumn{3}{l}{2011: 34; 2012: 38; 2013: 33; 2014: 29; 2015: 36} \\
+ \multicolumn{3}{l}{2016: 23; 2017: 20; 2018: 20; 2019: 10; 2020: 10} \\
+ \multicolumn{3}{l}{2021: 22; 2022: 58; 2023: 62; 2024: 60; 2025: 58} \\
+\bottomrule
+\end{tabular*}
+\end{adjustbox}
+\tabnote{Panel A traces the hand-collected sample from the MSX company list to the estimation sample. Firm counts are reported at each stage where they are defined; firm-years cover 2010 to 2025 (2010 provides lags only). Panel B classifies the 513 estimation observations by the source of their lagged financial statements. Panel C reports observations by year; 2019 and 2020 are thin because most FY2018 to FY2020 annual reports on msx.om are scanned images, from which the text-based measures cannot be scored.}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering
+\caption{Mediation and moderated mediation}\label{tab:med}
+\tablefont\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccc}
+\toprule
+Effect & Estimate & 95\% CI & CI excludes zero \\
+\midrule
+Total effect & -3.674 & [-5.427, -0.354] & Yes \\
+Direct effect & -2.972 & [-4.565, 0.327] & No \\
+a-path (leverage to GI) & -0.056 & [-0.121, 0.012] & No \\
+b-path (GI to CSP) & 12.485 & [7.868, 15.874] & Yes \\
+Indirect effect & -0.702 & [-1.707, 0.142] & No \\
+Indirect effect, low-carbon industries & -1.139 & [-2.276, -0.045] & Yes \\
+Indirect effect, carbon-intensive industries & -0.090 & [-1.480, 1.163] & No \\
+Index of moderated mediation, first stage & 1.049 & [-0.625, 2.549] & No \\
+Index of moderated mediation, second stage & 0.349 & [-0.088, 1.134] & No \\
+\bottomrule
+\end{tabular*}
+\end{adjustbox}
+\tabnote{Estimates come from Equations (1) to (5). Confidence intervals are percentile intervals from 2,000 firm-cluster bootstrap resamples. The indirect effect is $a \times b$; conditional indirect effects evaluate $a$ at CRE\_IND = 0 and 1. The index of moderated mediation follows \citet{Hayes2015}.}
+\end{table}

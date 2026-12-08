@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\caption{Variable definitions}\label{tab:defs}
+\tablefont\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lp{10.5cm}p{3.5cm}}
+\toprule
+Variable & Definition & Source \\
+\midrule
+CSP & Corporate sustainability performance: disclosure score on the 30 MSX ESG metrics (E1--E10, S1--S11, G1--G9). Each metric scores 0 (absent), 1 (mentioned) or 2 (mentioned with a figure); CSP = total score / 60 $\times$ 100. & Board report, MD\&A, governance report \\
+GI & Green innovation: mean of eight 0/1 items for green product (eco-materials, green products, recyclability, renewable-energy products) and green process innovation (emission reduction, energy and water efficiency, waste treatment, cleaner production). & As CSP \\
+LEV & Total liabilities / total assets, year $t-1$. & Audited balance sheet \\
+DEBT & Interest-bearing debt (bank borrowings, bonds, sukuk, Islamic financing) plus lease liabilities / total assets, year $t-1$ (robustness). & Audited balance sheet and notes \\
+CRE\_IND & 1 if the firm belongs to a carbon-intensive MSX sub-sector (oil and gas, power and water, cement, petrochemicals, mining, chemicals, construction materials), 0 otherwise. & MSX classification \\
+CRE\_TEXT & Climate-change attention: transition, physical and general climate keywords per 10,000 words, standardised. & Annual report text \\
+SIZE & Natural logarithm of total assets, $t-1$; ln(market capitalisation) in robustness. & Balance sheet; MSX prices \\
+ROA & Net profit / total assets, $t-1$. & Financial statements \\
+TANG & Property, plant and equipment / total assets, $t-1$. & Balance sheet \\
+LIQ & Current assets / current liabilities, $t-1$. & Balance sheet \\
+\bottomrule
+\end{tabular*}
+\end{adjustbox}
+\tabnote{All ratios are winsorised at the 1st and 99th percentiles of the 2010 to 2025 pooled sample. Keyword dictionaries for CSP, GI and CRE\_TEXT are listed in the online data appendix.}
+\end{table}

@@ -1,0 +1,71 @@
+Variable,Definition,Role
+symbol,MSX ticker,Identifier
+name,Company name,Identifier
+sector,MSX sector (Industrial or Services),Identifier
+sub_sector,MSX sub-sector,Identifier
+year,Fiscal year,Identifier
+data_quality,"Source of the current-year financial statement figures. 'MSX e-filing (2019+ format)' = standard MSX e-filing; A = own annual filing, agrees with next-year comparative column; B = own filing, balance-sheet identity holds; O = OCR of a scanned filing, balance-sheet identity verified; C = prior-year column of the next filing; none = no current-year statement (the observation uses lagged financials and current-year report text only)",Identifier
+IN_MAIN_SAMPLE,1 if the firm-year is in the 513-observation estimation sample,Identifier
+CSP_TEXT,"Corporate sustainability performance: disclosure score on the 30 MSX ESG metrics (E1-E10, S1-S11, G1-G9), each 0 (absent), 1 (mentioned) or 2 (with a figure); CSP = total / 60 x 100",Main model
+CSP_TEXT_E,Environmental pillar of CSP,Main model
+CSP_TEXT_S,Social pillar of CSP,Main model
+CSP_TEXT_G,Governance pillar of CSP,Main model
+GI_INDEX,Green innovation: mean of eight 0/1 items for green product and green process innovation (0 to 1),Main model
+GI_PRODUCT,Green product innovation sub-index,Main model
+GI_PROCESS,Green process innovation sub-index,Main model
+TLTA,Leverage: total liabilities / total assets,Main model
+L_TLTA,TLTA at t-1 (main LEV variable),Main model
+SIZE,"ln(total assets, OMR)",Main model
+L_SIZE,"ln(total assets, OMR), lagged one year (t-1)",Main model
+ROA,Net profit / total assets,Main model
+L_ROA,"Net profit / total assets, lagged one year (t-1)",Main model
+TANG,"Property, plant and equipment / total assets",Main model
+L_TANG,"Property, plant and equipment / total assets, lagged one year (t-1)",Main model
+LIQ,Current assets / current liabilities,Main model
+L_LIQ,"Current assets / current liabilities, lagged one year (t-1)",Main model
+CRE_IND,"1 if carbon-intensive MSX sub-sector (oil and gas, power and water, cement, petrochemicals, mining, chemicals, construction materials), 0 otherwise",Main model
+CRE_TEXT_Z,"Climate-change attention: transition, physical and general climate keywords per 10,000 words of annual report, standardised",Main model
+L_CRE_TEXT_Z,"Climate-change attention: transition, physical and general climate keywords per 10,000 words of annual report, standardised, lagged one year (t-1)",Main model
+LEV,Interest-bearing debt (incl. leases) / total assets,Robustness/extended
+L_LEV,"Interest-bearing debt (incl. leases) / total assets, lagged one year (t-1)",Robustness/extended
+DEBT_TOTAL,Interest-bearing debt (OMR),Robustness/extended
+SIZE_MCAP,ln(market capitalisation),Robustness/extended
+L_SIZE_MCAP,"ln(market capitalisation), lagged one year (t-1)",Robustness/extended
+MCAP,Market capitalisation: year-end close x shares (OMR),Robustness/extended
+MTB,Market value of equity / book equity,Robustness/extended
+L_MTB,"Market value of equity / book equity, lagged one year (t-1)",Robustness/extended
+DIV_PAYER,1 if cash dividend paid,Robustness/extended
+DIV_TA,Cash dividends / total assets,Robustness/extended
+L_DIV_TA,"Cash dividends / total assets, lagged one year (t-1)",Robustness/extended
+PAYOUT,Cash dividends / net profit,Robustness/extended
+CASH_TA,Cash / total assets,Robustness/extended
+L_CASH_TA,"Cash / total assets, lagged one year (t-1)",Robustness/extended
+ASSET_TURN,Revenue / total assets,Robustness/extended
+NPM,Net profit / revenue,Robustness/extended
+NDTS,Depreciation / total assets,Robustness/extended
+RE_TA,Retained earnings / total assets,Robustness/extended
+CFO_TA,Operating cash flow / total assets,Robustness/extended
+CAPEX_TA,Capital expenditure / total assets,Robustness/extended
+SALES_GROWTH,Annual revenue growth,Robustness/extended
+L_CSP_TEXT,"Corporate sustainability performance: disclosure score on the 30 MSX ESG metrics (E1-E10, S1-S11, G1-G9), each 0 (absent), 1 (mentioned) or 2 (with a figure); CSP = total / 60 x 100, lagged one year (t-1)",Robustness/extended
+L_GI_INDEX,"Green innovation: mean of eight 0/1 items for green product and green process innovation (0 to 1), lagged one year (t-1)",Robustness/extended
+total_assets,"Raw financial statement item (OMR), from audited annual statements",Raw item
+total_liabilities,"Raw financial statement item (OMR), from audited annual statements",Raw item
+total_equity,"Raw financial statement item (OMR), from audited annual statements",Raw item
+revenue,"Raw financial statement item (OMR), from audited annual statements",Raw item
+net_profit,"Raw financial statement item (OMR), from audited annual statements",Raw item
+ppe,"Raw financial statement item (OMR), from audited annual statements",Raw item
+current_assets,"Raw financial statement item (OMR), from audited annual statements",Raw item
+current_liabilities,"Raw financial statement item (OMR), from audited annual statements",Raw item
+cash_bs,"Raw financial statement item (OMR), from audited annual statements",Raw item
+cfo,"Raw financial statement item (OMR), from audited annual statements",Raw item
+capex,"Raw financial statement item (OMR), from audited annual statements",Raw item
+debt_st,"Raw financial statement item (OMR), from audited annual statements",Raw item
+debt_lt,"Raw financial statement item (OMR), from audited annual statements",Raw item
+lease_st,"Raw financial statement item (OMR), from audited annual statements",Raw item
+lease_lt,"Raw financial statement item (OMR), from audited annual statements",Raw item
+retained_earnings,"Raw financial statement item (OMR), from audited annual statements",Raw item
+depreciation,"Raw financial statement item (OMR), from audited annual statements",Raw item
+close,Year-end share price (OMR),Raw item
+shares,Shares outstanding,Raw item
+nominal,Nominal value per share (OMR),Raw item

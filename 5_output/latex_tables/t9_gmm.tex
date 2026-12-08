@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\centering
+\caption{Dynamic panel estimates (system GMM)}\label{tab:gmm}
+\tablefont\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccc}
+\toprule
+ & (1) & (2) & (3) \\
+Dependent variable & CSP$_t$ & GI$_t$ & CSP$_t$ \\
+\midrule
+CSP$_{t-1}$ & $0.683^{***}$ &  & $0.581^{***}$ \\
+ & (0.050) &  & (0.071) \\
+CSP$_{t-2}$ & $0.094$ &  & $0.086$ \\
+ & (0.075) &  & (0.092) \\
+GI$_{t-1}$ &  & $0.697^{***}$ &  \\
+ &  & (0.079) &  \\
+GI$_{t-2}$ &  & $0.180^{**}$ &  \\
+ &  & (0.080) &  \\
+LEV$_{t-1}$ & $0.188$ & $0.023$ & $-0.021$ \\
+ & (1.062) & (0.031) & (0.816) \\
+GI$_t$ &  &  & $8.326^{*}$ \\
+ &  &  & (4.993) \\
+\midrule
+Observations & 441 & 441 & 441 \\
+Firms & 83 & 83 & 83 \\
+Instruments & 45 & 45 & 48 \\
+AR(1) $p$-value & 0.000 & 0.000 & 0.000 \\
+AR(2) $p$-value & 0.745 & 0.143 & 0.308 \\
+Hansen $J$ $p$-value & 0.598 & 0.467 & 0.421 \\
+\bottomrule
+\end{tabular*}
+\end{adjustbox}
+\tabnote{Two-step system GMM \citep{BlundellBond1998} with collapsed instruments and Windmeijer-corrected standard errors \citep{Windmeijer2005} in parentheses. The dependent variable and GI are instrumented with their own lags 2 and 3; LEV$_{t-1}$ is treated as predetermined; controls (SIZE, ROA, TANG, LIQ) and year dummies instrument themselves and are not reported. *, ** and *** denote significance at the 10\%, 5\% and 1\% levels.}
+\end{table}
