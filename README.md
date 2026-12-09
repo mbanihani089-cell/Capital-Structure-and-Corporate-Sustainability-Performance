@@ -37,6 +37,7 @@ No proprietary database is used. The original filings remain available on the MS
   MSX_Final_Analysis_Data_N513.csv / .dta    estimation sample (513 firm-years, 81 firms, 2011 to 2025)
   MSX_Final_Analysis_Data_full_panel.csv     all 1,297 non-financial firm-years; IN_MAIN_SAMPLE flags the 513
   MSX_Final_Analysis_Data.xlsx               both datasets plus definitions and the sample funnel
+  MSX_Stata_Panel.dta                        all firm-years with every variable used by the Stata do-file
 3_documentation/
   variable_definitions.csv      definition and role of every variable in the analysis datasets
   text_coding_dictionaries.csv  keyword lists used to code the ESG metrics, green innovation items,
@@ -51,7 +52,7 @@ No proprietary database is used. The original filings remain available on the MS
   a_collection_ocr/             OCR and parsing of scanned statements (documentation of the collection step)
   b_variable_construction/      builds all variables and exports the analysis datasets
   c_analysis/                   estimation, bootstrap, GMM, XAI, tables and figures
-  d_stata/                      optional Stata do-file for the main fixed-effects models
+  d_stata/replicate_all_tables.do   Stata replication of Tables 1 and 3 to 10
 5_output/                       tables (LaTeX), figures and the estimation log as reported in the manuscript
 ```
 
@@ -74,7 +75,16 @@ python gen_tables.py     # writes all LaTeX tables to 5_output/latex_tables/
 
 Intermediate files are written to `work/`. Random seeds are fixed in the code, so the bootstrap intervals and machine-learning results reproduce exactly.
 
-`4_code/d_stata/replicate_main_tables.do` re-estimates the fixed-effects models of Table 5 in Stata with `reghdfe` on the `.dta` file. Coefficients should equal the Python results; clustered standard errors can differ slightly because of Stata's small-sample adjustment.
+### Stata
+
+`4_code/d_stata/replicate_all_tables.do` reproduces Tables 1 and 3 to 10 in Stata (version 16 or later) from `2_analysis_data/MSX_Stata_Panel.dta`. It installs `estout` and `xtabond2` from SSC if they are missing, writes every table to `5_output/stata/Stata_Tables.xlsx` and CSV files, and keeps a log. Run it from the folder `4_code/d_stata`:
+
+```
+cd "4_code/d_stata"
+do replicate_all_tables.do
+```
+
+After each table the log prints the value reported in the manuscript next to the Stata value for the key coefficients. The fixed-effects models use `areg` with firm effects absorbed, year dummies and firm-clustered standard errors; `areg` makes the same small-sample adjustment as the Python estimator, so coefficients and standard errors are identical. Bootstrap intervals (Tables 6 and 7) use Stata's own random draws, so their bounds can differ slightly from the Python bounds. System GMM (Table 10) uses `xtabond2`, whose first-step weighting matrix and Arellano-Bond tests are computed slightly differently from the Python implementation, so small differences are possible there too. Table 2 is text only, and Table 11 (XGBoost with SHAP values) is produced by `final2.py` because it has no standard Stata equivalent.
 
 Optional scripts in `c_analysis` (`curve.py`, `select.py`, `dyn.py`) run the specification curve, BIC model selection and further dynamic specifications discussed in the robustness section; `engine.py` (two-way fixed-effects estimator with firm-clustered errors) and `sysgmm.py` (two-step system GMM with collapsed instruments and Windmeijer correction) are helper modules.
 

@@ -20,3 +20,20 @@ D = os.path.join(ROOT, '2_analysis_data'); os.makedirs(D, exist_ok=True)
 est.to_csv(os.path.join(D, 'MSX_Final_Analysis_Data_N513.csv'), index=False)
 full.to_csv(os.path.join(D, 'MSX_Final_Analysis_Data_full_panel.csv'), index=False)
 print('estimation sample:', est.shape, 'firms:', est.symbol.nunique())
+
+# Stata versions: the estimation sample, and the full panel with every variable the Stata do-file needs
+lab = dict(zip(*[pd.read_csv(os.path.join(ROOT, '3_documentation', 'variable_definitions.csv'))[c] for c in ['Variable', 'Definition']]))
+def to_dta(df, path):
+    df = df.copy()
+    for c in df.columns:
+        if df[c].dtype == bool: df[c] = df[c].astype(int)
+        if df[c].dtype == object or str(df[c].dtype).startswith('str'): df[c] = df[c].fillna('').astype(str)
+    df.to_stata(path, write_index=False, version=118, variable_labels={c: str(lab.get(c, ''))[:80] for c in df.columns})
+to_dta(est, os.path.join(D, 'MSX_Final_Analysis_Data_N513.dta'))
+SV = ['symbol', 'name', 'sector', 'sub_sector', 'year', 'data_quality', 'IN_MAIN_SAMPLE',
+      'CSP_TEXT', 'GI_INDEX', 'CRE_IND', 'CRE_TEXT_Z', 'L_CRE_TEXT_Z', 'TLTA', 'L_TLTA', 'L_LEV',
+      'SIZE', 'ROA', 'TANG', 'LIQ', 'L_SIZE', 'L_ROA', 'L_TANG', 'L_LIQ', 'L_SIZE_MCAP',
+      'L_DIV_PAYER', 'L_DIV_TA', 'L_GROWTH', 'L_SALES_GROWTH', 'L_CFO_TA', 'L_ASSET_TURN', 'L_NPM',
+      'L_CSP_TEXT', 'L_GI_INDEX', 'total_assets', 'total_equity']
+to_dta(P[SV].reset_index(drop=True), os.path.join(D, 'MSX_Stata_Panel.dta'))
+print('Stata files written')
