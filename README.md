@@ -42,7 +42,11 @@ No proprietary database is used. The original filings remain available on the MS
   text_coding_dictionaries.csv  keyword lists used to code the ESG metrics, green innovation items,
                                 climate-risk terms, and the carbon-intensive sub-sector classification
   sample_construction.csv       sample funnel (Table 1)
+  source_document_index.csv     for every firm-year: the MSX filing (ZIP) used, its download link, the narrative
+                                files read for the text measures, their word count, and the statement source
 4_code/
+  a_collection_text/msx_text_coding.js   extracts the narrative report text and scores the ESG metrics,
+                                green innovation items and climate terms (produces annual_report_text_codes.csv)
   0_setup.py                    copies the raw files into work/
   a_collection_ocr/             OCR and parsing of scanned statements (documentation of the collection step)
   b_variable_construction/      builds all variables and exports the analysis datasets
@@ -78,7 +82,9 @@ Optional scripts in `c_analysis` (`curve.py`, `select.py`, `dyn.py`) run the spe
 
 1. **Firms.** All 143 companies on the MSX company list, listed and delisted. The 37 companies in the MSX financial sector are excluded, leaving 106 non-financial firms.
 2. **Financial statements.** For 2019 onwards, line items are taken from the MSX standard e-filing. For earlier years they are taken from the text layer of the filed PDF or Word statements. Scanned statements without a text layer are read by OCR (`a_collection_ocr/`): pages are rendered, read with Tesseract, values are assigned to columns by their x-position, and a firm-year is accepted only if total assets equal total liabilities plus equity within 0.5%. Unit errors (thousands versus units) are detected against the firm's median scale. `data_quality` records the source of each firm-year.
-3. **Annual-report text.** Each English annual report is coded against the dictionaries in `3_documentation/text_coding_dictionaries.csv`. Each of the 30 MSX ESG metrics scores 0 (absent), 1 (mentioned) or 2 (mentioned with a figure); each green innovation item scores 0 or 1. The item-level codes for every firm-year are in `1_raw_data/annual_report_text_codes.csv`, so all scores can be recomputed and checked.
+3. **Annual-report text.** For each firm-year, `4_code/a_collection_text/msx_text_coding.js` opens the audited annual filing on the MSX website, extracts the text of the narrative reports (board of directors or chairman's report, management discussion and analysis, corporate governance report; PDF and legacy Word files), and scores it against the dictionaries listed in `3_documentation/text_coding_dictionaries.csv`. Each of the 30 MSX ESG metrics scores 0 (absent), 1 (mentioned) or 2 (mentioned in a sentence that contains a figure, quantitative metrics only); each of the 8 green innovation items scores 0 or 1; climate terms are counted in three groups (transition, physical, general). The filing and the files read for every firm-year are listed in `3_documentation/source_document_index.csv`, and the resulting item-level codes are in `1_raw_data/annual_report_text_codes.csv`. Firm-years with 800 words of narrative text or fewer are treated as having no usable text.
+
+   The script runs in a web browser on www.msx.om, because the filings are served by that site: open https://www.msx.om, paste the script into the browser's developer console, and call, for example, `await codeFiling('AACT', 2021, 'AACT_2021_Yearly_e.zip')`. Re-running it on a random sample of 30 firm-years from the estimation sample (15 before and 15 after 2019) reproduces the stored word counts, all green innovation flags, all ESG metric scores and all climate-term counts exactly (`5_output/text_coding_validation.csv`).
 4. **Variables.** Ratios are winsorised at the 1st and 99th percentiles as stated in the code. Explanatory variables are lagged one year, using consecutive years only.
 5. **Sample.** Firm-years from 2011 with sustainability, green innovation and climate measures and lagged leverage and controls; singleton firms are dropped (Table 1).
 
