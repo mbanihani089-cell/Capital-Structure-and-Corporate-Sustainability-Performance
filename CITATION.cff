@@ -3,7 +3,8 @@ message: "If you use these data or code, please cite them as below."
 type: dataset
 title: "Replication package: Capital structure and corporate sustainability performance, evidence from the Muscat Stock Exchange (Oman)"
 version: "1.0"
-date-released: 2026-12-08
+date-released: 2026-12-09
+doi: 10.5281/zenodo.25024520
 license: CC-BY-4.0
 authors:
   - family-names: "Bani Hani"
@@ -12,3 +13,21 @@ authors:
     orcid: "https://orcid.org/0009-0000-6943-1253"
     email: "mbanihani089@gmail.com"
 keywords: [capital structure, sustainability performance, green innovation, climate risk, Oman, Muscat Stock Exchange]
+references:
+  - type: article
+    title: "Capital Structure and Corporate Sustainability Performance: The Mediating Role of Green Innovation and the Moderating Effect of Climate Risk Exposure. Evidence from the Muscat Stock Exchange"
+    status: submitted
+    authors:
+      - family-names: "Al Batayneh"
+        given-names: "Rafat"
+        affiliation: "College of Business, University of Buraimi, Oman"
+      - family-names: "Al Shehab"
+        given-names: "Ayman"
+        affiliation: "College of Business, University of Buraimi, Oman"
+      - family-names: "Bani Hani"
+        given-names: "Mohammad"
+        affiliation: "Independent Researcher, Amman, Jordan"
+        orcid: "https://orcid.org/0009-0000-6943-1253"
+      - family-names: "Mustafa"
+        given-names: "Saed Adnan"
+        affiliation: "College of Business, University of Buraimi, Oman"

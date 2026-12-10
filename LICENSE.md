@@ -1,5 +1,7 @@
 # Licence
 
+Data and code: Copyright (c) 2026 Mohammad Bani Hani. The data were collected and constructed by Mohammad Bani Hani.
+
 Data (folders 1_raw_data, 2_analysis_data, 3_documentation and 5_output): Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
 
 Code (folder 4_code): MIT License
