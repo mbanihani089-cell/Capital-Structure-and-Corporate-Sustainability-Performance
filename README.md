@@ -6,7 +6,7 @@
 
 **Data and code:** collected, constructed and maintained by Mohammad Bani Hani (ORCID 0009-0000-6943-1253), who owns this dataset and holds its copyright. Questions about the data and code: mbanihani089@gmail.com.
 
-**Cite the dataset as:** Bani Hani, M. (2026). *Replication package: Capital structure and corporate sustainability performance, evidence from the Muscat Stock Exchange (Oman)* (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25024520
+**Cite the dataset as:** Bani Hani, M. (2026). *Replication package: Capital structure and corporate sustainability performance, evidence from the Muscat Stock Exchange (Oman)* (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25029673
 
 This package contains the raw hand-collected data, the cleaned analysis datasets, variable definitions and coding dictionaries, and all code used to build the variables and produce every table and figure in the manuscript. Running the scripts in the order below on the raw files reproduces the analysis datasets exactly and Tables 1 to 11 identically.
 
